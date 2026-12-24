@@ -47,15 +47,15 @@ I build tools to solve my own problems, then share them. Shipping beats perfect.
       <a href="https://wardex-smoky.vercel.app"><b>Join the waitlist →</b></a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kartik-007/flowprompt"><img src="media/flowprompt.gif" width="100%" alt="Searching and pasting a saved prompt"></a>
-      <h3>⌨️ flowprompt</h3>
-      Your prompts, one hotkey away in the Mac menu bar. Search, press Enter, and it's pasted.<br><br>
-      <a href="https://github.com/Kartik-007/flowprompt"><b>Install it →</b></a>
+      <a href="https://github.com/Kartik-007/small-model-big-maths"><img src="media/small-model.png" width="100%" alt="Chart: a small AI model going from 86.96% to 90.67% on a maths test"></a>
+      <h3>🧮 Small Model, Big Maths</h3>
+      A small AI model that got better at maths by studying its own right and wrong answers. 86.96% to 90.67% on the GSM8K test, and 4th place at Overmind's hackathon.<br><br>
+      <a href="https://github.com/Kartik-007/small-model-big-maths"><b>See how →</b></a>
     </td>
   </tr>
 </table>
 
-Also: **[spotify-cli](https://github.com/Kartik-007/spotify-cli-macos)** cleans up your Spotify library from the terminal, or by asking Claude.
+Also: **[flowprompt](https://github.com/Kartik-007/flowprompt)** keeps your prompts one hotkey away in the Mac menu bar, and **[spotify-cli](https://github.com/Kartik-007/spotify-cli-macos)** cleans up your Spotify library from the terminal, or by asking Claude.
 
 ## How I think
 
@@ -75,7 +75,7 @@ If we get it right, here's the future I'd like to live in: serious illness is as
 |---|---|---|---|
 | Dec 2026 | Claude Community x Tavily Build Day, New York | [No Heat NYC](https://github.com/Kartik-007/no-heat-nyc) | 🥇 First place in New York |
 | Oct 2026 | MongoDB, SF Tech Week | [Skill Smith](https://github.com/Kartik-007/skill-smith) | 🏅 [Finalist, top 6 of 92 projects](https://cerebralvalley.ai/e/mongodb-sftw-hackathon/hackathon/gallery/15) |
-| Oct 2026 | Overmind, Small Model, Big Maths | [A fine-tuned 4B maths model](https://x.com/kartmehra/status/2114539846412767327) | 86.96% to 90.67% on the GSM8K test |
+| Oct 2026 | Overmind, Small Model, Big Maths | [Small Model, Big Maths](https://github.com/Kartik-007/small-model-big-maths) | 🏅 4th place, 86.96% to 90.67% on the GSM8K test |
 
 ## Find me
 

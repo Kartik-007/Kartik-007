@@ -1,4 +1,4 @@
-<img src="media/banner.jpg" width="100%" alt="You are made of stardust, in chrome blue letters that break up into stars">
+<img src="media/banner.gif" width="100%" alt="Pixel art: Kartik Mehra coding at a space station window, with a dog, a cat and a giant ringed planet outside">
 
 # Hi, I'm Kartik 👋
 
